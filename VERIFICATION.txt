@@ -1,0 +1,3 @@
+v1.2 Linux, CPython 3.12.16: 38 passed in 44.19s
+External-lock tests cover the default, outside-checkout enforcement, symlinks, mandatory hashes, bad wheel hash, same bytes across six runs, digest and reproduce output, and local-only scope.
+The ten-PR pilot was run using the actual v1.2 local CLI. Its separate evidence package records each input lock, SHA-256, output, and methodology. No hosted workflow change or hosted rerun for v1.2.
